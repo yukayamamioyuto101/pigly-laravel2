@@ -3,7 +3,7 @@
 
 ## Dockerビルド
 
-1.git clone 
+1.git clone https://github.com/yukayamamioyuto101/pigly-laravel2.git pigly-laravel
 
 2.cd pigly-laravel
 
