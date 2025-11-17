@@ -18,11 +18,26 @@
 
 2.composer install
 
-3.cp .env .example .env
+3.cp .env.example .env
 
+4..envに必要な情報を入力
+　　mysql:
+      DB_CONNECTION=mysql
+      
+　　　DB_HOST=mysql
+   
+　　　DB_PORT=3306
+   
+　　　DB_DATABASE=laravel_db
+   
+　　　DB_USERNAME=laravel_user
+   
+　　　DB_PASSWORD=laravel_pass
+   
+   
 4.php artisan key:generate
 
-5.php artisan migrate#
+5.php artisan migrate
 （必要に応じて　chmod -R 775 storage bootstrap/cache）
 
 6.php artisan db:seed
